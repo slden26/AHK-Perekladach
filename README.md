@@ -1,2 +1,25 @@
-# AHK-Perekladach
-Легкий віджет перекладача для LibreTranslate/Mozhi (Ctrl+Alt+T)
+# AHK Перекладач (віджет)
+Легкий **Ctrl+Alt+T** віджет для серверів **LibreTranslate/Mozhi**.
+
+## ✨ Можливості
+- Працює з **LibreTranslate** та **Mozhi** (однаковий API)
+- **Англ↔Рос↔Укр** (можна розширити)
+- Поле для зміни **URL сервера** на льоту
+- **Меню трея** + **автозапуск**
+- UTF-8 кирилиця без "кракозябр"
+- **Шрифт 12pt**, плаваюче вікно
+
+## 📥 Встановлення
+1. Завантаж `translator.exe` або `translator.ahk`
+2. Запусти → **Ctrl+Alt+T**
+3. Введи URL свого сервера (порт `:5000` за замовчуванням)
+4. **Готово!**
+
+## ⚙️ Сервер
+```bash
+
+# LibreTranslate
+docker run -ti --rm -p 5000:5000 libretranslate/libretranslate --load-only en,ru,uk
+
+# Mozhi (твій: 192.168.ххх.ххх:хххх)
+
